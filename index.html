@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ORVION: tecnología soberana. Apps cifradas, privadas y sin dependencia de grandes corporaciones. Tus datos viven en tu dispositivo.">
+  <title>ORVION — Ecosistema Soberano</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0e14;
+      color: #e6edf3;
+      font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 28px 24px;
+      text-align: center;
+      border-bottom: 1px solid #1c2430;
+    }
+    .logo {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 6px;
+      color: #22d3ee;
+    }
+    .logo span { color: #e6edf3; }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 48px 24px;
+      gap: 22px;
+    }
+    h1 {
+      font-size: clamp(30px, 7vw, 52px);
+      font-weight: 800;
+      line-height: 1.18;
+      max-width: 720px;
+    }
+    h1 em { color: #22d3ee; font-style: normal; }
+    .sub {
+      font-size: clamp(15px, 3.8vw, 19px);
+      color: #9aa7b5;
+      max-width: 580px;
+      line-height: 1.65;
+    }
+    .botones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+      margin-top: 14px;
+    }
+    .btn {
+      padding: 15px 30px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primario {
+      background: #22d3ee;
+      color: #0a0e14;
+      box-shadow: 0 0 26px rgba(34,211,238,.35);
+    }
+    .btn-secundario {
+      background: transparent;
+      color: #22d3ee;
+      border: 1.5px solid #22d3ee;
+    }
+    footer {
+      padding: 22px;
+      text-align: center;
+      font-size: 13px;
+      color: #5b6773;
+      border-top: 1px solid #1c2430;
+    }
+    footer b { color: #22d3ee; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ORV<span>ION</span></div>
+  </header>
+
+  <main>
+    <h1>Tecnología <em>soberana</em>.<br>Crecemos desde la oscuridad.</h1>
+    <p class="sub">Aplicaciones cifradas, privadas y sin dependencia de grandes corporaciones. Tus datos viven en tu dispositivo. No en nuestros servidores.</p>
+    <div class="botones">
+      <a class="btn btn-primario" href="https://urbanoinserriangeljesus-tech.github.io/forge/">Probar FORGE</a>
+      <a class="btn btn-secundario" href="https://github.com/urbanoinserriangeljesus-tech/forja/releases/download/v1.0.0/FORGE.apk">Descargar APK</a>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 <b>ORVION</b> · Sin rastreadores. Sin Google. Sin nube.
+  </footer>
+</body>
+</html>
